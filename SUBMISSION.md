@@ -42,4 +42,4 @@ The user study runs on Tally (form `RW0d8Q`); the analysis plan is
 `docs/questionnaire_analysis_plan_2026-12-06.md`. The anonymised ratings and the
 descriptive summary are committed: `results/questionnaire_ratings_2026-12-07.csv`
 and `results/questionnaire_descriptive_2026-12-07.md` (16 participants, 96 ratings;
-mean V4 advantage +0.31, 95% CI 0.01-0.59). Raw submissions are not committed.
+mean V4 advantage +0.31, 95% CI 0.00-0.59, exact Wilcoxon p = 0.049). Raw submissions are not committed.

@@ -119,4 +119,7 @@ Source and tests are untouched.
 | --- | --- |
 | `questionnaire_ratings_2026-12-07.csv` | anonymised long format: one row per participant (P01-P14) x group, with Q1 score, Q2 choice, Q3 reasons, and the V4 advantage after applying the A/B mapping |
 | `questionnaire_descriptive_2026-12-07.md` | descriptive summary: per-participant V4 advantage (mean +0.36, 95% CI 0.04-0.66), per-group medians, Q1 distribution, Q3 frequencies |
-| `tools/analyze_questionnaire.py` | the script that produces both, from the raw Tally export |
+| `questionnaire_analysis_2026-12-07.md` / `.json` | inferential analysis: exact Wilcoxon p = 0.049, sign test 0.057, position check 0.94, Q2 binomial, Q1-Q2 agreement |
+| `figures/questionnaire_advantage_by_group.png` | group means with 95% bootstrap CIs |
+| `tools/analyze_questionnaire.py` | reshapes the raw Tally export into the anonymised ratings table |
+| `tools/questionnaire_stats.py` | the statistical analysis and the figure |

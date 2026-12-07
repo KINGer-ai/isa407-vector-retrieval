@@ -1,0 +1,84 @@
+{
+ "participants": 16,
+ "ratings": 96,
+ "mean_advantage": 0.312,
+ "sd": 0.614,
+ "median": 0.417,
+ "ci95": [
+  0.0,
+  0.594
+ ],
+ "dz": 0.509,
+ "wilcoxon": {
+  "n_nonzero": 14,
+  "w_plus": 83.5,
+  "p_two_sided": 0.049
+ },
+ "sign_test": {
+  "n_nonzero": 14,
+  "positive": 11,
+  "p_two_sided": 0.0574
+ },
+ "position": {
+  "mean_diff_A_minus_B": 0.042,
+  "wilcoxon_p": 0.9426
+ },
+ "q2": {
+  "decisive": 66,
+  "v4": 37,
+  "v0": 29,
+  "p": 0.3891
+ },
+ "q1_q2_agreement": {
+  "n": 63,
+  "agree": 58,
+  "rate": 0.921
+ },
+ "per_group": {
+  "P1": {
+   "mean": 0.0,
+   "ci": [
+    -0.5,
+    0.5
+   ]
+  },
+  "P2": {
+   "mean": 1.625,
+   "ci": [
+    1.188,
+    2.0
+   ]
+  },
+  "P3": {
+   "mean": 1.25,
+   "ci": [
+    0.562,
+    1.812
+   ]
+  },
+  "P4": {
+   "mean": -0.5,
+   "ci": [
+    -1.188,
+    0.25
+   ]
+  },
+  "P5": {
+   "mean": -0.25,
+   "ci": [
+    -0.875,
+    0.375
+   ]
+  },
+  "P6": {
+   "mean": -0.25,
+   "ci": [
+    -0.75,
+    0.25
+   ]
+  }
+ },
+ "positive": 11,
+ "negative": 3,
+ "zero": 2
+}

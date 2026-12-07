@@ -273,7 +273,7 @@ is the author's own work (100%).
   the 20 answerable items, and is calibrated against a 20-item author self-review
   (14/20 exact category agreement), which is not independent. The questionnaire has 16 complete
   responses (96 ratings): mean V4 advantage +0.31 on a -2 to +2 scale, 95% CI
-  0.01-0.59, descriptive only (`results/questionnaire_descriptive_2026-12-07.md`).
+  0.00-0.59; exact Wilcoxon p = 0.049, i.e. borderline (`results/questionnaire_analysis_2026-12-07.md`).
 - The corpus is a static snapshot; images/OCR are not extracted, so articles
   whose content is only in images are under-covered.
 - Vector indexes are not updated incrementally: re-ingest requires a rebuild.
