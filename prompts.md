@@ -153,7 +153,7 @@ than transcribed.
 | 62 | 12-06 22:21 | All our reports, slides and so on will be in English. |
 | 63 | 12-06 22:34 | [Attached the questionnaire zip and the submissions CSV] Analyse the questionnaire data. |
 | 64 | 12-06 22:47 | Keep the question part unchanged, but merge P1-P6 into one whole as six questions; copy the opening steps from https://tally.so/r/ladJjN, without the ethics number because we do not have one. |
-| 65 | 12-06 22:59 | Change the contact to 2385781559@qq.com; put each evaluation on its own page with a next-question flow; give a little more but not too much; for each group's Q3 why, offer some options and allow multiple selection. |
+| 65 | 12-06 22:59 | Change the contact to [contact email]; put each evaluation on its own page with a next-question flow; give a little more but not too much; for each group's Q3 why, offer some options and allow multiple selection. |
 | 66 | 12-06 23:12 | [Tally API key - redacted] |
 | 67 | 12-06 23:22 | How should I analyse my latest questionnaire (RW0d8Q)? |
 | 68 | 12-07 00:04 | Delete the outdated files on my desktop. |
