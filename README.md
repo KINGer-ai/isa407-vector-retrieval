@@ -152,7 +152,7 @@ reference only.
 | `tools/eval_retrieval.py` | article/chunk/window × lexical/dense/hybrid retrieval matrix |
 | `tools/heldout_report.py` | held-out metrics split by difficulty |
 | `data/heldout_v1.jsonl`, `.sha256` | frozen held-out set and checksum |
-| `data/questionnaire_zh.md` | user-study questionnaire (collection pending) |
+| `docs/questionnaire_administered.md` | questionnaire as administered (closed 2026-12-07, 16 responses) |
 | `docs/heldout_plan.md` | how the held-out set was written and frozen |
 | `docs/literature_review.md`, `.docx` | English literature review (2021–2026, 30 references, Times New Roman) |
 | `docs/questionnaire_analysis_plan_2026-12-06.md` | analysis plan for the 6-group questionnaire (RW0d8Q) |

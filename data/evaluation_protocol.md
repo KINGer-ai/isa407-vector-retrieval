@@ -4,7 +4,7 @@ The 30 questions in `test_locked.jsonl` were used during development. Treat thei
 existing scores as diagnostic results, not as a held-out final test. No human
 review or user study result has been fabricated here.
 
-1. Copy `review_template.jsonl` to a separate review file. For each suggestion,
+1. Create a review JSONL with one object per suggestion (see the schema in this file). For each suggestion,
    inspect the complete source article, including images when the text is sparse.
    Record a reviewer code, date, decision, reason, final tags and exact supporting
    quotes. Empty tags also need an explicit reason. Do not merge suggestions until
