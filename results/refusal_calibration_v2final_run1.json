@@ -1,0 +1,380 @@
+{
+  "rows": [
+    {
+      "qid": "v2-001",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-002",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-003",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-004",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-005",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-006",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-007",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.25,
+      "acceptable": false,
+      "span_support": 0.0,
+      "refusal_type": "unsupported"
+    },
+    {
+      "qid": "v2-008",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-009",
+      "type": "paraphrase",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-010",
+      "type": "paraphrase",
+      "expected": "answered",
+      "action": "abstained",
+      "score": 0.0,
+      "acceptable": false,
+      "span_support": 0.0,
+      "refusal_type": "abstained"
+    },
+    {
+      "qid": "v2-011",
+      "type": "paraphrase",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-012",
+      "type": "paraphrase",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.45,
+      "acceptable": false,
+      "span_support": 0.0,
+      "refusal_type": "unsupported"
+    },
+    {
+      "qid": "v2-013",
+      "type": "paraphrase",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-014",
+      "type": "paraphrase",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-015",
+      "type": "multi_doc",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-016",
+      "type": "multi_doc",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-017",
+      "type": "multi_doc",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-018",
+      "type": "multi_doc",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-019",
+      "type": "multi_doc",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-020",
+      "type": "multi_doc",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.0,
+      "acceptable": false,
+      "span_support": 0.0,
+      "refusal_type": "unsupported"
+    },
+    {
+      "qid": "v2-021",
+      "type": "ambiguous",
+      "expected": "clarify",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": false,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-022",
+      "type": "ambiguous",
+      "expected": "clarify",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": false,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-023",
+      "type": "ambiguous",
+      "expected": "clarify",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": false,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-024",
+      "type": "ambiguous",
+      "expected": "clarify",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": false,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-025",
+      "type": "ambiguous",
+      "expected": "clarify",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": false,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-026",
+      "type": "unanswerable",
+      "expected": "abstained",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": false,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "v2-027",
+      "type": "unanswerable",
+      "expected": "abstained",
+      "action": "abstained",
+      "score": 0.0,
+      "acceptable": true,
+      "span_support": 0.0,
+      "refusal_type": "abstained"
+    },
+    {
+      "qid": "v2-028",
+      "type": "unanswerable",
+      "expected": "abstained",
+      "action": "abstained",
+      "score": 0.0,
+      "acceptable": true,
+      "span_support": 0.0,
+      "refusal_type": "abstained"
+    },
+    {
+      "qid": "v2-029",
+      "type": "unanswerable",
+      "expected": "abstained",
+      "action": "abstained",
+      "score": 0.0,
+      "acceptable": true,
+      "span_support": 0.0,
+      "refusal_type": "abstained"
+    },
+    {
+      "qid": "v2-030",
+      "type": "unanswerable",
+      "expected": "abstained",
+      "action": "abstained",
+      "score": 0.0,
+      "acceptable": true,
+      "span_support": 0.0,
+      "refusal_type": "abstained"
+    }
+  ],
+  "curve": [
+    {
+      "threshold": 1.0,
+      "coverage": 0.1,
+      "risk": 0.0
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.733,
+      "risk": 0.273
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 0.767,
+      "risk": 0.304
+    },
+    {
+      "threshold": 0.25,
+      "coverage": 0.8,
+      "risk": 0.333
+    },
+    {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "risk": 0.333
+    }
+  ],
+  "recommended": {
+    "threshold": 1.0,
+    "coverage": 0.1,
+    "risk": 0.0
+  },
+  "max_risk": 0.2,
+  "refusal_types": {
+    "supported": 22,
+    "unsupported": 3,
+    "abstained": 5
+  },
+  "examples": {
+    "supported": [
+      "v2-001",
+      "v2-002",
+      "v2-003",
+      "v2-004",
+      "v2-005",
+      "v2-006",
+      "v2-008",
+      "v2-009",
+      "v2-011",
+      "v2-013",
+      "v2-014",
+      "v2-015",
+      "v2-016",
+      "v2-017",
+      "v2-018",
+      "v2-019",
+      "v2-021",
+      "v2-022",
+      "v2-023",
+      "v2-024",
+      "v2-025",
+      "v2-026"
+    ],
+    "unsupported": [
+      "v2-007",
+      "v2-012",
+      "v2-020"
+    ],
+    "abstained": [
+      "v2-010",
+      "v2-027",
+      "v2-028",
+      "v2-029",
+      "v2-030"
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "summary": {
+    "judged": 20,
+    "skipped": 10,
+    "accuracy": 0.85,
+    "per_type": {
+      "factual": {
+        "n": 8,
+        "accuracy": 0.875
+      },
+      "paraphrase": {
+        "n": 6,
+        "accuracy": 1.0
+      },
+      "multi_doc": {
+        "n": 6,
+        "accuracy": 0.667
+      }
+    },
+    "counts": {
+      "correct": 17,
+      "partial": 0,
+      "incorrect": 3,
+      "unknown": 0
+    }
+  },
+  "rows": [
+    {
+      "qid": "heldout-001",
+      "type": "factual",
+      "question": "《西浦图书馆年度数据解读（2024版）》是哪一年发布的？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "答案与参考一致，均为2025年（2025-01-16）。",
+      "answer": "《西浦图书馆年度数据解读（2024版）》发布于2025年。证据显示其发布日期为「2025-01-16」[1]。"
+    },
+    {
+      "qid": "heldout-002",
+      "type": "factual",
+      "question": "2026年国家自然科学基金，产金融合学院获批几项？其中面上项目几项？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Both the total (3项) and the面上项目 count (1项) match the reference.",
+      "answer": "产金融合学院共获批3项2026年度国家自然科学基金项目：「西交利物浦大学产金融合学院共获批3项国家自然科学基金项目」[1]。其中面上项目1项：「包含外国学者研究基金项目2项、面上项目1项」[1]。"
+    },
+    {
+      "qid": "heldout-003",
+      "type": "factual",
+      "question": "数学物理学院2026硕士新生欢迎会上，金融数学项目的项目主任是谁？",
+      "verdict": "incorrect",
+      "score": 0,
+      "reason": "Reference states 曹弋博士; candidate says cannot confirm and does not give the answer.",
+      "answer": "根据现有证据，无法确认数学物理学院2026硕士新生欢迎会上金融数学项目的项目主任是谁。\n\n关于2026硕士新生欢迎会的报道[2]只提到活动涵盖「学院介绍、四个硕士专业项目解读、成长顾问（DA）支持体系介绍与毕业生代表分享」[2]，但未列出各硕士项目主任的姓名。\n\n其他证据中出现的金融数学项目主任姓名均不属于该2026欢迎会的语境：\n- 「金融数学硕士项目主任谢德军博士」[1]出自2023年硕士开放日回顾；\n- 「硕士金融数学项目主任曹弋博士」[5]出自2026年德勤体验营相关文章，并非新生欢迎会报道。\n\n因此，证据不足以回答该问题。"
+    },
+    {
+      "qid": "heldout-004",
+      "type": "factual",
+      "question": "《2024年中国内地本科新生入学奖学金实施办法》中，二等入学奖学金的额度是多少？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "候选答案明确给出二等入学奖学金为2024年四分之一学费/学年，与参考一致。",
+      "answer": "根据《2024年中国内地本科新生入学奖学金实施办法》，二等入学奖学金的额度为「二等入学奖学金：2024年四分之一学费/学年」[1]。"
+    },
+    {
+      "qid": "heldout-005",
+      "type": "factual",
+      "question": "2026级新生开学典礼在哪里举行？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Candidate states the ceremony is held at 苏州奥林匹克体育中心, matching the reference.",
+      "answer": "2026级新生开学典礼在苏州奥林匹克体育中心举行：「2026级新生开学典礼在苏州奥林匹克体育中心举行」[7]。同一表述亦见于[10]、[11]、[12]。"
+    },
+    {
+      "qid": "heldout-006",
+      "type": "factual",
+      "question": "西浦学者2026年度国家自然科学基金共获批多少个立项项目？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Candidate states 26 funded projects, matching the reference.",
+      "answer": "西浦学者2026年度国家自然科学基金共获批26个立项项目：「西交利物浦大学（以下简称“西浦”）学者共获批26个立项项目」[3]。"
+    },
+    {
+      "qid": "heldout-007",
+      "type": "factual",
+      "question": "CASA氮化镓功率器件与模块工作组第二次会议何时在西浦举行？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "候选答案明确给出2026年8月20日，与参考答案一致。",
+      "answer": "CASA氮化镓功率器件与模块工作组第二次会议于2026年8月20日在西交利物浦大学举行：「2026年8月20日，第三代半导体产业技术创新战略联盟（CASA）标准化委员会氮化镓（GaN）功率器件与模块工作组第二次会议在西交利物浦大学圆满落幕。」[1]"
+    },
+    {
+      "qid": "heldout-008",
+      "type": "factual",
+      "question": "参加2026年Chem-E-Car竞赛的西浦队伍由多少名本科生组成、获得哪些奖项？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Both facts match: 10 undergraduates, national second prize and best poster award.",
+      "answer": "2026年Chem-E-Car竞赛的西浦队伍由10名本科生组成，并获得全国二等奖和最佳海报奖。\n\n依据：「这支由10名本科生组成的队伍斩获全国二等奖和最佳海报奖」[1]（[2]中亦有相同表述）。"
+    },
+    {
+      "qid": "heldout-009",
+      "type": "paraphrase",
+      "question": "西浦2026年新学年的国际学生规模有多大？来自多少个国家/地区？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Both facts match: 1436 international students and Hong Kong/Macau/Taiwan students, from 93 countries and regions.",
+      "answer": "2026年新学年，西浦国际学生规模为「欢迎来自全球93个国家和地区的1436名国际生和中国港澳台地区学生」[3]，即来自「93个国家和地区」[3]。同一数据在[10]中也有记载：「欢迎来自全球93个国家和地区的1436名国际生和中国港澳台地区学生」[10]。\n\n需要注意，这1436人包含国际生和中国港澳台地区学生，并非仅指国际学生。"
+    },
+    {
+      "qid": "heldout-010",
+      "type": "paraphrase",
+      "question": "IBSS 2026校友大会的主题是什么？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Candidate states the theme exactly as in the reference: 智汇归航 创见未来.",
+      "answer": "2026 IBSS校友大会的主题是「智汇归航 创见未来」[1]。原文表述为：「本届大会以“智汇归航 创见未来”为主题，围绕“立足当下变革：资本、人才与创新的跨界交流”展开」[1]。"
+    },
+    {
+      "qid": "heldout-011",
+      "type": "paraphrase",
+      "question": "西浦-集萃学院2026级研究生新生见面会定在哪一天？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Candidate states the date 2026年9月2日, matching the reference.",
+      "answer": "西浦-集萃学院2026级研究生新生见面会定在2026年9月2日（星期三）举行：「2026年9月2日（星期三）， 西浦-集萃学院研究生新生见面会即将与大家见面！」[1]。活动时间为当天9:30–11:30：「时间：2026年9月2日（星期三）9:30–11:30」[1]。"
+    },
+    {
+      "qid": "heldout-012",
+      "type": "paraphrase",
+      "question": "第四届世界科学智能大赛何时落幕？有多少名选手报名？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Both the date (2026年7月17日) and the number of registered contestants (17977名) match the reference.",
+      "answer": "第四届世界科学智能大赛于2026年7月17日圆满落幕 「2026年7月17日，由上海科学智能研究院与复旦大学联合主办、阿里云天池协办的第四届世界科学智能大赛圆满落幕」[1]，共有17977名选手报名参赛 「本届大赛吸引了来自全球32个国家和地区的17977名选手报名参赛」[1]。"
+    },
+    {
+      "qid": "heldout-013",
+      "type": "paraphrase",
+      "question": "2026级新生的开学典礼是哪一天举办的？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "候选答案明确给出8月30日，与参考答案一致。",
+      "answer": "2026级新生开学典礼于8月30日举办：「8月30日，西交利物浦大学迎来又一批怀揣梦想的青年学子，2026级新生开学典礼在苏州奥林匹克体育中心举行」[6]。"
+    },
+    {
+      "qid": "heldout-014",
+      "type": "paraphrase",
+      "question": "2026年社团招新一共有多少个社团参加、地点在哪里？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Both facts match: 162 clubs and 南校区中心湖广场.",
+      "answer": "根据现有证据，2026年社团招新共有162个社团参加，地点在西交利物浦大学南校区中心湖广场：「西浦162个社团展位沿湖排开」[5]；「9月4日上午，西交利物浦大学南校区中心湖广场人声鼎沸」[5]。"
+    },
+    {
+      "qid": "heldout-015",
+      "type": "multi_doc",
+      "question": "2026年西浦的学生来自多少个国家和地区？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Both figures (90 and 93) and the differing scopes are correctly reported, matching the reference.",
+      "answer": "根据现有证据，2026年西浦新生来自「全球90个国家和地区」[3][6][9][12]，即90个国家和地区；另有报道称国际生及港澳台学生来自「全球93个国家和地区」[10]。两处口径不同，需注意区分。"
+    },
+    {
+      "qid": "heldout-016",
+      "type": "multi_doc",
+      "question": "2023年西浦校长特别奖学金最高约合多少万元？两篇报道的说法一致吗？",
+      "verdict": "incorrect",
+      "score": 0,
+      "reason": "Candidate gives ~8.8万元 instead of ~35万元 and fails to confirm the two reports' figures (35万 vs 35.2w) are consistent.",
+      "answer": "关于2023年西浦校长特别奖学金的最高金额，证据中只有[7]给出了具体数额：「校长特别奖：2023年全额学费/学年，8w8」[7]，即约8.8万元。其他证据（如[1][3][11][12]）仅说明「校长特别奖学金：2023年全额学费/学年」[1][3][11][12]，未给出具体金额。\n\n关于“两篇报道的说法是否一致”：您所指的“两篇报道”不够明确，请说明是哪两篇（例如[1]与[3]，或[1]与[7]）。就现有证据看，[1]和[3]对校长特别奖学金的表述相同，均为「2023年全额学费/学年」[1][3]；但只有[7]提到「8w8」[7]，其他报道未给出金额，因此无法就“最高约合多少万元”进行两篇之间的数值比对。"
+    },
+    {
+      "qid": "heldout-017",
+      "type": "multi_doc",
+      "question": "2026年硕士招生简章（全校版）比2025年版晚多少天发布？",
+      "verdict": "incorrect",
+      "score": 0,
+      "reason": "Reference answer is 371 days; candidate gives 1/5/6 days and claims indeterminable, contradicting the reference.",
+      "answer": "根据所给证据，2026年全校版硕士招生简章的发布日期为「2025-10-22」[1]；2025年全校版简章在证据中出现多个发布日期，包括「2024-10-21」[2]、「2024-10-16」[10]、「2024-10-17」[11]。因此无法确定唯一基准日，也就无法给出一个确定的“晚多少天”。若以2024-10-21为基准，则相差1天；若以2024-10-16为基准，则相差6天；若以2024-10-17为基准，则相差5天。请确认应以哪一版/哪一日期作为2025年版的发布日。"
+    },
+    {
+      "qid": "heldout-018",
+      "type": "multi_doc",
+      "question": "2026年国家自然科学基金立项中，IBSS与产金融合学院合计多少项？占全校26项的百分之多少（保留一位小数）？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "合计12项、占比46.2%均与参考答案一致。",
+      "answer": "IBSS获批9项：「共获得9项国家自然科学基金项目资助」[2]；产金融合学院获批3项：「西交利物浦大学产金融合学院共获批3项国家自然科学基金项目」[1]。合计12项。全校共26项：「西交利物浦大学（以下简称“西浦”）学者共获批26个立项项目」[3]。占比为12÷26≈46.2%。"
+    },
+    {
+      "qid": "heldout-019",
+      "type": "multi_doc",
+      "question": "2026年8月22日，浙江、福建、四川三地的校友迎新活动分别在哪座城市举行？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Candidate gives 杭州、福州、成都, matching the reference exactly.",
+      "answer": "根据所给证据，三地活动举办城市如下：\n\n- **浙江**：在杭州举行。「8月22日，2026西交利物浦大学校友事务办公室浙江校友联络处迎新送新分享会在杭州举行」[9]\n- **福建**：在福州举行。「福建校友联络处将于2026年8月22日下午2点于福州仓山区盖山镇双湖二路6号中国电信（福州分公司）培训中心2楼培训中心第六会议室开展“迎新送新”活动」[5]；回顾文章亦载「2026年8月22日，西交利物浦大学福建校友联络处迎新送新活动在福州市成功举办」[3]\n- **四川**：在成都举行。「8月22日，成都，四川校友联络处成功举办2026年度迎新送新活动」[11]；活动地点为「四川省成都市成华区【建设南支路23号】成华文创大厦2层路演厅」[2]"
+    },
+    {
+      "qid": "heldout-020",
+      "type": "multi_doc",
+      "question": "图书馆年度数据解读的2024版与2025版，发布日期相隔多少天？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "答案给出370天，与参考一致。",
+      "answer": "2025版发布于「2026-01-21」[1]，2024版发布于「2025-01-16」[2]。两版发布日期相隔370天（2025-01-16至2026-01-21）。"
+    }
+  ]
+}

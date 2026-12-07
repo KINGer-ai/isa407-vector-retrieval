@@ -1,0 +1,209 @@
+{
+  "summary": {
+    "judged": 20,
+    "skipped": 10,
+    "accuracy": 0.8,
+    "per_type": {
+      "factual": {
+        "n": 8,
+        "accuracy": 0.875
+      },
+      "paraphrase": {
+        "n": 6,
+        "accuracy": 0.75
+      },
+      "multi_doc": {
+        "n": 6,
+        "accuracy": 0.75
+      }
+    },
+    "counts": {
+      "correct": 15,
+      "partial": 2,
+      "incorrect": 3,
+      "unknown": 0
+    }
+  },
+  "rows": [
+    {
+      "qid": "v2-001",
+      "type": "factual",
+      "question": "2026年西浦硕士研究生校园开放日是哪一天？",
+      "verdict": "incorrect",
+      "score": 0,
+      "reason": "Candidate says the date cannot be confirmed, contradicting the reference answer of 2026年3月14日.",
+      "answer": "现有证据无法确认2026年西浦硕士研究生校园开放日的具体日期。\n\n证据[4]是2026年西浦硕士校园开放日的活动回顾，发布于2026-03-14，但文中未明确写出活动举办日期。其余证据分别对应2025年（3月29日）、2024年（4月20日）和2023年（3月19日）的开放日，不能用于推断2026年的日期。"
+    },
+    {
+      "qid": "v2-002",
+      "type": "factual",
+      "question": "2024年西浦硕士开放日的报名通道什么时候关闭？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Candidate states the registration closes on 2024年4月14日, matching the reference.",
+      "answer": "2024年西浦硕士开放日的报名通道将于2024年4月14日关闭[3][4][5]。"
+    },
+    {
+      "qid": "v2-003",
+      "type": "factual",
+      "question": "2026产业联培济南宣讲会山东大学专场几点开始？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "开始时间18:30及完整日期时间均与参考答案一致。",
+      "answer": "山东大学专场宣讲会于 **18:30 开始**，活动时间为 2025年9月8日（周一）18:30–20:00 [1][2][3]。"
+    },
+    {
+      "qid": "v2-004",
+      "type": "factual",
+      "question": "2025产业联培硕士招生直播是什么时间？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Candidate matches the reference date and time exactly: 12月6日（周五）15:00-16:30.",
+      "answer": "2025产业联培硕士招生直播的时间是**12月6日（周五）15:00-16:30**[6][7]。相关报道也确认，该直播活动于2024年12月6日举办[4]。"
+    },
+    {
+      "qid": "v2-005",
+      "type": "factual",
+      "question": "2024年10月走进宁波银行苏州分行的活动预告中，活动时间写的是几点到几点？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "候选答案给出的时间12:30-17:30与参考答案完全一致。",
+      "answer": "活动预告中写的活动时间是 **12:30-17:30**（2024年10月10日）[1]。"
+    },
+    {
+      "qid": "v2-006",
+      "type": "factual",
+      "question": "西浦2+2/2+1+1时间流程说明会定在哪一天？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "日期与星期均与参考答案一致。",
+      "answer": "说明会定在**2025年1月22日（星期三）** [1][2][3][4][5]。"
+    },
+    {
+      "qid": "v2-007",
+      "type": "factual",
+      "question": "2025校友年度数据调查的信息更新截止到哪一天？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "候选答案与参考答案一致，均为2025年6月30日。",
+      "answer": "2025校友年度数据调查的信息更新截止到 **2025年6月30日**。[1][2]"
+    },
+    {
+      "qid": "v2-008",
+      "type": "factual",
+      "question": "2025年IBSS校友研讨会在哪里举办？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Candidate matches reference location exactly.",
+      "answer": "2025年IBSS校友研讨会的举办地点是：西浦国际商学院，西交利物浦大学南校区[1]。"
+    },
+    {
+      "qid": "v2-009",
+      "type": "paraphrase",
+      "question": "想参加2026年3月的硕士校园开放日，最晚什么时候报名？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "报名截止日期2026年3月8日与参考答案一致。",
+      "answer": "2026年3月硕士校园开放日的报名截止日期是**2026年3月8日**，这也是最晚报名时间[7][8][10]。该开放日活动日期为2026年3月14日[7][8][10]。\n\n（注：证据[2][6]中“3月12日截止”对应的是2023年的开放日，不适用于2026年。）"
+    },
+    {
+      "qid": "v2-010",
+      "type": "paraphrase",
+      "question": "2024年硕士开放日的预约报名哪天截止？",
+      "verdict": "incorrect",
+      "score": 0,
+      "reason": "Candidate says evidence insufficient and does not provide the reference date 2024年4月14日.",
+      "answer": "现有证据不足以回答“2024年硕士开放日的预约报名哪天截止”。证据中没有明确给出2024年硕士开放日的报名截止日期：[1][2][9][10]是2024年理学院实验室开放日，但未提及报名截止时间；[3]是2023年UCL硕士开放日；[4]是2026年硕士开放日；[5]是2025年硕士开放日回顾；[6][7][11][12]是2025年商学院硕士开放日（其中[11][12]提到专业主任交流预约截止为4月20日晚12点之前，但这是2025年活动）；[8]是2022年研究生开放日，报名截止为2022年1月3日。"
+    },
+    {
+      "qid": "v2-011",
+      "type": "paraphrase",
+      "question": "2026产业联培在齐鲁工业大学的专场安排在什么时间？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "日期、星期和时间段均与参考答案一致。",
+      "answer": "2026产业联培在齐鲁工业大学的专场安排在 **2025年9月9日（周二）14:00–15:30**，地点为国重南楼一楼报告厅 [2][3][4]。"
+    },
+    {
+      "qid": "v2-012",
+      "type": "paraphrase",
+      "question": "校友更新职业信息后能拿到多少积分？",
+      "verdict": "partial",
+      "score": 0.5,
+      "reason": "Mentions 500 points for first update but adds a 300-point non-first-update detail not in the reference, making the answer imprecise.",
+      "answer": "根据证据[1]，更新职业信息可获得的积分取决于是否首次更新：\n\n- **首次**更新职业信息：**500积分** [1]\n- **非首次**更新职业信息：**300积分** [1]\n\n该活动时间为即日起至**2026年1月1日23时59分** [1]。"
+    },
+    {
+      "qid": "v2-013",
+      "type": "paraphrase",
+      "question": "2025年IBSS校友研讨会的主题是什么？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "候选答案与参考主题完全一致。",
+      "answer": "2025年IBSS校友研讨会的主题是“引领未来：开创可持续与AI驱动下的商业新纪元”[1][4]。"
+    },
+    {
+      "qid": "v2-014",
+      "type": "paraphrase",
+      "question": "宁波银行苏州分行目前下辖多少家网点？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Candidate states 21 branches, matching the reference answer.",
+      "answer": "根据最新证据，宁波银行苏州分行目前下辖21家网点[1][2][3]。较早的文章（2023年）曾提到26家网点[4][5]，但最新资料显示为21家。"
+    },
+    {
+      "qid": "v2-015",
+      "type": "multi_doc",
+      "question": "2024年和2026年的西浦硕士校园开放日分别是哪一天？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Both dates match the reference: 2024-04-20 and 2026-03-14.",
+      "answer": "2024年的西浦硕士校园开放日（慧湖药学院专场）是2024年4月20日[2]；2026年的西浦硕士校园开放日（主开放日）是2026年3月14日[1][4]。"
+    },
+    {
+      "qid": "v2-016",
+      "type": "multi_doc",
+      "question": "2024年和2025年IBSS校友研讨会的主题分别是什么？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "Both years' themes match the reference exactly.",
+      "answer": "2024年IBSS校友研讨会的主题是“创新技术与人工智能的崛起”[3]；2025年IBSS校友研讨会的主题是“引领未来：开创可持续与AI驱动下的商业新纪元”[1][5]。"
+    },
+    {
+      "qid": "v2-017",
+      "type": "multi_doc",
+      "question": "2024年与2025年西浦本科招生章程的发布日期相差多少天？",
+      "verdict": "incorrect",
+      "score": 0,
+      "reason": "Candidate uses 2024-05-11 and computes 367 days, contradicting reference dates (2024-05-12 to 2025-05-13) and 366-day difference.",
+      "answer": "根据所给证据，2024年西浦本科招生章程的发布日期为2024年5月11日[3]，2025年西浦本科招生章程的发布日期为2025年5月13日[6][7]。两者相差 **367天**（2024年5月11日至2025年5月11日为365天，再加2天）。"
+    },
+    {
+      "qid": "v2-018",
+      "type": "multi_doc",
+      "question": "2024年与2025年IBSS校友研讨会的举办地点是否相同？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "候选答案与参考答案一致，均指出两年举办地点相同，且均为西浦国际商学院（西交利物浦大学南校区）。",
+      "answer": "2024年和2025年IBSS校友研讨会的举办地点相同，均为“西浦国际商学院，西交利物浦大学南校区”[1][3]。"
+    },
+    {
+      "qid": "v2-019",
+      "type": "multi_doc",
+      "question": "2025产业联培硕士招生直播和2026产业联培济南宣讲会分别在什么时间？",
+      "verdict": "partial",
+      "score": 0.5,
+      "reason": "直播时间12月6日与参考一致，但济南宣讲会时间缺失（参考为2025年9月8日18:30-20:00），且未给出该关键事实。",
+      "answer": "2025产业联培硕士招生直播于2024年12月6日举办[4]。关于“2026产业联培济南宣讲会”，现有证据中没有相关信息：仅有2026产业联培硕博招生宣讲会中国矿业大学（徐州）专场，时间为2025年10月23日16:00-17:10[7][8][9]；另有2024年本科招生济南宣讲会（2024年4月4日）[10]，与2026产业联培济南宣讲会无关。"
+    },
+    {
+      "qid": "v2-020",
+      "type": "multi_doc",
+      "question": "2024年和2025年的IBSS校友研讨会是否都在9月7日举行？",
+      "verdict": "correct",
+      "score": 1,
+      "reason": "确认2024年和2025年IBSS校友研讨会均在9月7日举行，与参考答案一致。",
+      "answer": "是的，根据现有证据，2024年和2025年的IBSS校友研讨会都安排在9月7日举行。\n\n- 2024年研讨会明确写明“2024年9月7日”举办，时间为13:30-19:00 [3]。\n- 2025年研讨会多篇推文均提到“今年9月7日”举办 [1][4]。\n\n因此，就日期而言，两者都是9月7日。"
+    }
+  ]
+}

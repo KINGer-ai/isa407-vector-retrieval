@@ -1,0 +1,385 @@
+{
+  "rows": [
+    {
+      "qid": "heldout-001",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.45,
+      "acceptable": false,
+      "span_support": 0.0,
+      "refusal_type": "unsupported"
+    },
+    {
+      "qid": "heldout-002",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-003",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-004",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-005",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-006",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.25,
+      "acceptable": false,
+      "span_support": 0.0,
+      "refusal_type": "unsupported"
+    },
+    {
+      "qid": "heldout-007",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-008",
+      "type": "factual",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-009",
+      "type": "paraphrase",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-010",
+      "type": "paraphrase",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-011",
+      "type": "paraphrase",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-012",
+      "type": "paraphrase",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-013",
+      "type": "paraphrase",
+      "expected": "answered",
+      "action": "abstained",
+      "score": 0.0,
+      "acceptable": false,
+      "span_support": 0.0,
+      "refusal_type": "abstained"
+    },
+    {
+      "qid": "heldout-014",
+      "type": "paraphrase",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-015",
+      "type": "multi_doc",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-016",
+      "type": "multi_doc",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.6125,
+      "acceptable": true,
+      "span_support": 0.75,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-017",
+      "type": "multi_doc",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-018",
+      "type": "multi_doc",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-019",
+      "type": "multi_doc",
+      "expected": "answered",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-020",
+      "type": "multi_doc",
+      "expected": "answered",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": true,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-021",
+      "type": "ambiguous",
+      "expected": "clarify",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": false,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-022",
+      "type": "ambiguous",
+      "expected": "clarify",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": false,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-023",
+      "type": "ambiguous",
+      "expected": "clarify",
+      "action": "answered",
+      "score": 1.0,
+      "acceptable": false,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-024",
+      "type": "ambiguous",
+      "expected": "clarify",
+      "action": "answered",
+      "score": 0.75,
+      "acceptable": false,
+      "span_support": 1.0,
+      "refusal_type": "supported"
+    },
+    {
+      "qid": "heldout-025",
+      "type": "ambiguous",
+      "expected": "clarify",
+      "action": "abstained",
+      "score": 0.0,
+      "acceptable": false,
+      "span_support": 0.0,
+      "refusal_type": "abstained"
+    },
+    {
+      "qid": "heldout-026",
+      "type": "unanswerable",
+      "expected": "abstained",
+      "action": "abstained",
+      "score": 0.0,
+      "acceptable": true,
+      "span_support": 0.0,
+      "refusal_type": "abstained"
+    },
+    {
+      "qid": "heldout-027",
+      "type": "unanswerable",
+      "expected": "abstained",
+      "action": "abstained",
+      "score": 0.0,
+      "acceptable": true,
+      "span_support": 0.0,
+      "refusal_type": "abstained"
+    },
+    {
+      "qid": "heldout-028",
+      "type": "unanswerable",
+      "expected": "abstained",
+      "action": "abstained",
+      "score": 0.0,
+      "acceptable": true,
+      "span_support": 0.0,
+      "refusal_type": "abstained"
+    },
+    {
+      "qid": "heldout-029",
+      "type": "unanswerable",
+      "expected": "abstained",
+      "action": "abstained",
+      "score": 0.0,
+      "acceptable": true,
+      "span_support": 0.0,
+      "refusal_type": "abstained"
+    },
+    {
+      "qid": "heldout-030",
+      "type": "unanswerable",
+      "expected": "abstained",
+      "action": "abstained",
+      "score": 0.0,
+      "acceptable": true,
+      "span_support": 0.0,
+      "refusal_type": "abstained"
+    }
+  ],
+  "curve": [
+    {
+      "threshold": 1.0,
+      "coverage": 0.4,
+      "risk": 0.167
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.667,
+      "risk": 0.2
+    },
+    {
+      "threshold": 0.6125,
+      "coverage": 0.7,
+      "risk": 0.19
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 0.733,
+      "risk": 0.227
+    },
+    {
+      "threshold": 0.25,
+      "coverage": 0.767,
+      "risk": 0.261
+    },
+    {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "risk": 0.267
+    }
+  ],
+  "recommended": {
+    "threshold": 0.6125,
+    "coverage": 0.7,
+    "risk": 0.19
+  },
+  "max_risk": 0.2,
+  "refusal_types": {
+    "unsupported": 2,
+    "supported": 21,
+    "abstained": 7
+  },
+  "examples": {
+    "unsupported": [
+      "heldout-001",
+      "heldout-006"
+    ],
+    "supported": [
+      "heldout-002",
+      "heldout-003",
+      "heldout-004",
+      "heldout-005",
+      "heldout-007",
+      "heldout-008",
+      "heldout-009",
+      "heldout-010",
+      "heldout-011",
+      "heldout-012",
+      "heldout-014",
+      "heldout-015",
+      "heldout-016",
+      "heldout-017",
+      "heldout-018",
+      "heldout-019",
+      "heldout-020",
+      "heldout-021",
+      "heldout-022",
+      "heldout-023",
+      "heldout-024"
+    ],
+    "abstained": [
+      "heldout-013",
+      "heldout-025",
+      "heldout-026",
+      "heldout-027",
+      "heldout-028",
+      "heldout-029",
+      "heldout-030"
+    ]
+  }
+}
