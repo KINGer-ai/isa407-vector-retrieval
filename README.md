@@ -280,6 +280,14 @@ is the author's own work (100%).
 - The corpus is used under the course's research permission; do not redistribute
   article text.
 
+## Data availability
+
+The article corpus and passage text are not redistributed. The SQLite database and
+vector indexes stay local, and in `results/*answers*.json` each evidence passage is
+replaced by `text_sha256` / `text_chars` (and `passages_sha256` for packed
+passages). Answers keep their short verbatim quotes, which is what the citation
+checker verifies. The frozen question files and their hashes are tracked in `data/`.
+
 ## Reproduction
 
 ```powershell

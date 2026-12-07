@@ -1,5 +1,10 @@
 # results/ index
 
+Note (2026-12-07): the corpus and passage text are not redistributed. In the
+`*answers*.json` files each evidence item now carries `text_sha256` / `text_chars`
+instead of the article text, so citation checks can still be re-run against the
+local database without publishing article content.
+
 Two kinds of artifacts live here. Only the **held-out v3** files are final
 scores. The v1 and v2 reports are development-set evidence for design choices and
 negative results; they are **not** test scores.

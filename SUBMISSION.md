@@ -20,8 +20,10 @@ submission checklist.
 
 The corpus database (`data/corpus.db`, 1.36 GB) and the vector indexes
 (`data/vectors/`, `data/chunk_vectors/`, `data/window_vectors/`, ~3 GB) exceed
-GitHub limits. The retrieval code rebuilds them from the private article
-snapshot; the frozen question files and their hashes are tracked.
+GitHub limits, and article text must not be redistributed. In
+`results/*answers*.json` the evidence passages are stored as hashes
+(`text_sha256`) rather than text. The retrieval code rebuilds the indexes from the
+private article snapshot; the frozen question files and their hashes are tracked.
 
 ```powershell
 python -m tools.verify_heldout      # checks data/heldout_v*.jsonl against *.sha256
