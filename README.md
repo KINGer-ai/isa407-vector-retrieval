@@ -271,7 +271,7 @@ is the author's own work (100%).
   Multi-document and ambiguous questions remain the weak spots.
 - The judge is the same model family as the generator (`deepseek-chat`), scores only
   the 20 answerable items, and is calibrated against a 20-item author self-review
-  (14/20 exact category agreement), which is not independent. The questionnaire has 16 complete
+  (14/20 exact category agreement), which is not independent. The questionnaire closed on 2026-12-07 with 16 complete
   responses (96 ratings): mean V4 advantage +0.31 on a -2 to +2 scale, 95% CI
   0.00-0.59; exact Wilcoxon p = 0.049, i.e. borderline (`results/questionnaire_analysis_2026-12-07.md`).
 - The corpus is a static snapshot; images/OCR are not extracted, so articles

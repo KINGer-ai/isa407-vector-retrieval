@@ -1,3 +1,7 @@
+> Superseded: this is the earlier 8-group design (target 8-12 respondents, different items). The
+> instrument that was actually administered is `docs/questionnaire_administered.md`; the analysis
+> plan is `docs/questionnaire_analysis_plan_2026-12-06.md`.
+
 # 问卷施测与分析计划
 
 ## 目标
