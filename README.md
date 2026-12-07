@@ -284,7 +284,8 @@ is the author's own work (100%).
 ## Data availability
 
 The article corpus and passage text are not redistributed. The SQLite database and
-vector indexes stay local, and in `results/*answers*.json` each evidence passage is
+vector indexes are distributed through the cloud link in `DATA_LINK.md` (see
+`data/DATA_MANIFEST.md` for sizes and SHA-256), and in `results/*answers*.json` each evidence passage is
 replaced by `text_sha256` / `text_chars` (and `passages_sha256` for packed
 passages). Answers keep their short verbatim quotes, which is what the citation
 checker verifies. The frozen question files and their hashes are tracked in `data/`.

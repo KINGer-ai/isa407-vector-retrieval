@@ -19,9 +19,11 @@ submission checklist.
 
 ## What is not in git
 
-The corpus database (`data/corpus.db`, 1.36 GB) and the vector indexes
+The corpus database (`data/corpus.db`, 1.4 GB) and the vector indexes
 (`data/vectors/`, `data/chunk_vectors/`, `data/window_vectors/`, ~3 GB) exceed
-GitHub limits, and article text must not be redistributed. In
+GitHub limits, so they are distributed through the cloud-storage link in
+`DATA_LINK.md` (allowed by the course for large data); `data/DATA_MANIFEST.md`
+lists each file with its SHA-256. Article text must not be redistributed. In
 `results/*answers*.json` the evidence passages are stored as hashes
 (`text_sha256`) rather than text. The retrieval code rebuilds the indexes from the
 private article snapshot; the frozen question files and their hashes are tracked.
