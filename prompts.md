@@ -7,10 +7,8 @@ in the benchmark files, with English translations in the `question_en` field.
 Chinese fragments inside the runtime templates are quoted examples that are part
 of the prompt strings themselves, not prose.
 
-This file has two parts. **Part A** records the Codex sessions that scoped the
-project and inspected the archive (19-26 November). **Part B** records the DeepSeek
-Harness sessions that built and evaluated the system (3-7 December). Both are
-translated from the original Chinese into English; API keys are redacted.
+The development instructions below are translated from the original Chinese into
+English and listed in chronological order (HKT); API keys are redacted.
 
 ## Runtime prompt templates
 
@@ -83,51 +81,12 @@ Given the article and allowed SDG targets, assign at most three labels. Use a ta
 
 User: `{allowed_targets_json, goals_json, article_text}`
 
-## Part A - Project scoping and data exploration (Codex, 19-26 Nov 2026)
+## Development and writing usage (3-7 Dec 2026)
 
-The project was scoped and the supplied archive inspected in Codex sessions before
-development moved to the DeepSeek Harness. Messages below are the original
-instructions, translated; times are HKT. Configuration messages (e.g. "disable
-WSL") are omitted. No assistant sessions from 27 November to 2 December are
-recorded in the archives used for this log; Part B resumes on 3 December.
-
-| # | When | Instruction (English) |
-| ---: | --- | --- |
-| A1 | 11-19 13:41 | Help us pick a high-scoring title for Option 2. |
-| A2 | 11-19 13:41 | Don't build anything yet. |
-| A3 | 11-19 13:43 | If I want a high mark, how should I design or choose the topic? |
-| A4 | 11-19 13:44 | What do we do now? Lay out the work and the final plan. |
-| A5 | 11-19 13:46 | Explain what Option 2 actually asks for. |
-| A6 | 11-19 13:48 | What is the original task? |
-| A7 | 11-19 13:48 | What did it originally ask us to do? |
-| A8 | 11-19 13:49 | Give the sources for these. |
-| A9 | 11-19 13:49 | What is the basis for the core functionality? |
-| A10 | 11-19 13:54 | So what is our project called? |
-| A11 | 11-19 13:58 | What is this project actually asking us to do? |
-| A12 | 11-23 11:09 | Following Option 2, help me start thinking about how to begin. |
-| A13 | 11-23 11:15 | [WeChatData.zip] The teacher said this data was crawled with a WorkBody scraper and is incomplete, so we need to improve the current version. The link is in the original post - open it, import the data and inspect what problems exist. Our direction is to propose improvements based on those problems. |
-| A14 | 11-23 11:55 | Give us a short title. |
-| A15 | 11-23 12:01 | We are not doing announcement Q&A. |
-| A16 | 11-23 12:01 | Just a plain name. |
-| A17 | 11-23 12:02 | Drop "incomplete corpus"; the title should highlight our research. |
-| A18 | 11-23 12:02 | Rethink the ones I just gave you. |
-| A19 | 11-23 12:04 | Let's lock in "XJTLU Official Account Intelligent Q&A System". |
-| A20 | 11-26 20:52 | Unzip this to the desktop. |
-| A21 | 11-26 20:53 | Merge the sizes of these two archives. |
-| A22 | 11-26 20:54 | After merging, delete the original archives. |
-| A23 | 11-26 20:56 | Now unzip this one. |
-| A24 | 11-26 21:00 | Now help me browse through and get it running. |
-| A25 | 11-26 21:07 | Analyse this, compare it with the NLP coursework, and analyse our topic further. |
-| A26 | 11-26 22:30 | My understanding: first get what the teacher gave us running, then improve it by looking at frontier papers - does that count as innovation? |
-
-## Part B - Development and evaluation (DeepSeek Harness, 3-7 Dec 2026)
-
-Development and evaluation ran in DeepSeek Harness sessions in the project
-directory. The instructions below are translated from the original Chinese and
-listed in chronological order (HKT). API keys are redacted. These are the messages
-that directed work; a further 68 messages were status checks and one-word
-confirmations ("done?", "ok", "continue") and are summarised here rather than
-transcribed.
+The instructions below are translated from the original Chinese and listed in
+chronological order (HKT). These are the messages that directed work; a further
+68 messages were status checks and one-word confirmations ("done?", "ok",
+"continue") and are summarised here rather than transcribed.
 
 | # | When | Instruction (English) |
 | ---: | --- | --- |
