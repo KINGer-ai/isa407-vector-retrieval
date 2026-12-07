@@ -41,5 +41,5 @@ Held-out v3, 30 questions, two runs: judge 0.750 / 0.750; citation support
 The user study runs on Tally (form `RW0d8Q`); the analysis plan is
 `docs/questionnaire_analysis_plan_2026-12-06.md`. The anonymised ratings and the
 descriptive summary are committed: `results/questionnaire_ratings_2026-12-07.csv`
-and `results/questionnaire_descriptive_2026-12-07.md` (14 participants, 84 ratings;
-mean V4 advantage +0.36, 95% CI 0.04-0.66). Raw submissions are not committed.
+and `results/questionnaire_descriptive_2026-12-07.md` (16 participants, 96 ratings;
+mean V4 advantage +0.31, 95% CI 0.01-0.59). Raw submissions are not committed.
