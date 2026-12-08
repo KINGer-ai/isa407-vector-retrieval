@@ -256,14 +256,6 @@ Development-set diagnostics for these experiments are in
 These six cases are the concrete agenda for future work: conflict detection,
 year-aware clarification, and multi-document aggregation.
 
-## Contributions
-
-This project was completed individually by **Simu He (student ID 2686299)**.
-Unless stated otherwise, every component — literature review, corpus ingestion,
-index construction, retrieval and agent design, evaluation harness, held-out set
-construction, human answer check, questionnaire design and analysis, and writing —
-is the author's own work (100%).
-
 ## Limitations
 
 - Answer correctness is 0.750 on the held-out v3 set (judge-weighted, correct = 1,
