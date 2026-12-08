@@ -121,5 +121,8 @@ Source and tests are untouched.
 | `questionnaire_descriptive_2026-12-07.md` | descriptive summary: per-participant V4 advantage (mean +0.36, 95% CI 0.04-0.66), per-group medians, Q1 distribution, Q3 frequencies |
 | `questionnaire_analysis_2026-12-07.md` / `.json` | inferential analysis: exact Wilcoxon p = 0.049, sign test 0.057, position check 0.94, Q2 binomial, Q1-Q2 agreement |
 | `figures/questionnaire_advantage_by_group.png` | group means with 95% bootstrap CIs |
+| `figures/judge_v0_v4.png` | answer correctness: V0 vs the two V4 runs |
+| `figures/retrieval_recall_at5.png` | R@5 for lexical / hybrid / dense on v3 |
+| `figures/ablation_dev_v2.png` | component ablation on the development set |
 | `tools/analyze_questionnaire.py` | reshapes the raw Tally export into the anonymised ratings table |
 | `tools/questionnaire_stats.py` | the statistical analysis and the figure |
