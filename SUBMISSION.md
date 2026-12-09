@@ -8,7 +8,7 @@ submission checklist.
 
 | Requirement | Where |
 | --- | --- |
-| `prompts.md` — all AI usage, English | [prompts.md](prompts.md) (runtime templates + 68 development instructions) |
+| `prompts.md` — all AI usage, English | [prompts.md](prompts.md) (runtime templates + 27 development instructions) |
 | Code | `src/`, `vector_cli.py`, `tools/` |
 | Data and artefacts | held-out questions and reference answers in `data/heldout_v*.jsonl`; corpus and vector indexes are **not** in git (see below) |
 | Evaluations | `results/` — answer scores, judges, retrieval matrices, refusal calibration, human review |
