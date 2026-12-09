@@ -256,6 +256,20 @@ Development-set diagnostics for these experiments are in
 These six cases are the concrete agenda for future work: conflict detection,
 year-aware clarification, and multi-document aggregation.
 
+## Contributions
+
+The project was completed by three members with equal overall contributions
+(one third each): **王子谦 (2684921)**, **何思穆 (2686299)**, and
+**陶明建 (2686252)**.
+
+| Work | Responsible member(s) |
+| --- | --- |
+| Vector index construction; questionnaire design | 王子谦 |
+| Held-out test set construction; questionnaire results analysis | 何思穆 |
+| Manual answer and citation review (R1) | 陶明建 |
+| Corpus ingestion and organisation; literature review | All three members |
+| Retrieval and agent design; evaluation harness development | 何思穆 and 陶明建 |
+
 ## Limitations
 
 - Answer correctness is 0.750 on the held-out v3 set (judge-weighted, correct = 1,
