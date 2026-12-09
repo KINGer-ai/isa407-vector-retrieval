@@ -14,7 +14,7 @@ submission checklist.
 | Evaluations | `results/` — answer scores, judges, retrieval matrices, refusal calibration, human review |
 | Analysis scripts | `tools/eval_answers.py`, `tools/eval_retrieval.py`, `tools/llm_judge_answers.py`, `tools/refusal_calibration.py`, `tools/verify_heldout.py` |
 | README with contributions | [README.md](README.md) |
-| Slides (`.pptx`) | `ISA407_Group_Presentation.pptx` (15 slides: 12 main + 3 appendix, speaker notes included) |
+| Slides (`.pptx`) | `4321.pptx` (15 slides: 12 main + 3 appendix, speaker notes included) |
 | Individual report | submitted separately on the Learning Mall |
 
 ## What is not in git

@@ -37,6 +37,8 @@ This "quote or do not claim" rule is the single largest reliability change in th
 project: deterministic citation support rose from 0.036 to 0.657 and uncited
 answers dropped to zero.
 
+The Chinese example inside template 2 means: the open day is held on 14 March, quoted as 「the open day is held on 14 March」[1].
+
 ### 3. Citation support check (`src/qa.py`, when a valid citation exists)
 
 System:
