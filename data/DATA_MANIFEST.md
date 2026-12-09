@@ -7,7 +7,7 @@ models), and every file below has a SHA-256 so a reviewer can verify the downloa
 | File | Size | SHA-256 |
 | --- | ---: | --- |
 | `data/corpus.db` | 1.33 GB | `68084306e59d3575ae14c015c8eeae7084a02ab0c2a4e2688e3146b75c8d6824` |
-| `data/vectors/vectors.npy` | 59.7 MB | `8dbc8156863835b7ce1ba75d7b41a6f7b52615e3d36bf721a0a36d208986df8a` |
+| `data/vectors/vectors.npy` | 79.6 MB | `dd3ea56afaf889a4f4678bf7213102be666fde35b037cc8a10948d5156143abb` |
 | `data/chunk_vectors/index_d8e91e9a567e.usearch` | 362 MB | `0b0c0824ee41b4cd8934363a4ed15b732b92b2081827675dfbbab46e232a058b` |
 | `data/chunk_vectors/vectors_d8e91e9a567e.npy` | 330 MB | `d0d9f5d1d2199bfd8a1dd5f0320a718e9a8b8ef9f86284d882fa09b7d302b68d` |
 | `data/chunk_vectors/ids_d8e91e9a567e.json` | 4.5 MB | `16af4b6c58affd4ed456d31fbbff4307a16cb1e1c172ad0af489fd86743c86c3` |
@@ -20,8 +20,10 @@ Small sidecar files travel with the indexes: `data/vectors/manifest.json`,
 `data/vectors/ids.json`, `data/chunk_vectors/manifest.json`,
 `data/window_vectors/manifest.json`.
 
-The article index is an exact numpy matrix (`vectors.npy`); chunk and window
-indexes use USearch plus the matching `.npy` and `ids_*.json`.
+The article index is an exact numpy matrix (`vectors.npy`) built with
+`BAAI/bge-small-zh-v1.5` (512 dimensions). The chunk and window indexes were
+built earlier with MiniLM (384 dimensions) and are kept for the development
+ablation only; the final system uses the article index.
 
 ## Verify a download
 
